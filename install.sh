@@ -36,7 +36,8 @@ cd $APP_DIR/backend
 python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
-export DATABASE_URL="postgresql://eco_user:eco_pass@localhost/eco_db"
+pip install "psycopg[binary]" "bcrypt==4.0.1"
+export DATABASE_URL="postgresql+psycopg://eco_user:eco_pass@localhost/eco_db"
 pytest || true
 nohup uvicorn main:app --host 0.0.0.0 --port 8000 > /var/log/eco_backend.log 2>&1 &
 
