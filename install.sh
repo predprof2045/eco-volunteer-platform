@@ -20,7 +20,7 @@ sudo git clone $REPO_URL $APP_DIR
 cd $APP_DIR
 
 echo "=== 4. Установка ИИ-агента opencode ==="
-sudo npm install -g @opencode/cli"
+sudo npm install -g @opencode/cli
 
 echo "=== 5. Генерация модулей с помощью opencode ==="
 MODEL="opencode/deepseek-v4.1-flash-free"
