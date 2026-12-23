@@ -23,7 +23,7 @@
 
 ```bash
 apt-get update && apt-get install -y git sudo
-git clone https://github.com/predprof2045/eco-volunteer-platform.git****
+git clone https://github.com/predprof2045/eco-volunteer-platform.git
 cd eco-volunteer-platform
 chmod +x install.sh
 ./install.sh
